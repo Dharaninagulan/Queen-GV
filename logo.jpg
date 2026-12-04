@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Queen GV crown logo">
+  <rect width="64" height="64" rx="14" fill="#5B2A86"/>
+  <path d="M12 44 L10 20 L22 30 L32 14 L42 30 L54 20 L52 44 Z" fill="#F5B700"/>
+  <rect x="12" y="46" width="40" height="6" rx="2" fill="#F5B700"/>
+  <circle cx="10" cy="19" r="3" fill="#F5B700"/>
+  <circle cx="32" cy="13" r="3" fill="#F5B700"/>
+  <circle cx="54" cy="19" r="3" fill="#F5B700"/>
+</svg>
